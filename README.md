@@ -16,13 +16,21 @@ Substituir controles manuais por um sistema estruturado com banco de dados relac
 
 ---
 
-## 📌 Progresso do Projeto
-- [x] **Etapa 1:** Levantamento de Requisitos e Documentação do Projeto ([`docs/`](./docs))
+## 🗄️ Modelagem do Banco de Dados (DER)
+A estrutura relacional conta com 4 entidades principais (`Cliente`, `Servico`, `Atendimento` e `Pagamento`), aplicando cardinalidades **1:N** e **1:1** para garantir a integridade referencial dos atendimentos e pagamentos:
+
+![Diagrama Entidade-Relacionamento BarberSuaVibe](./docs/02-diagrama-der-barbersuavibe.png)
 
 ---
 
-## 📄 Documentação
-Os documentos de especificação e levantamento inicial de requisitos estão disponíveis na pasta [`/docs`](./docs).
+## 📌 Progresso do Projeto
+- [x] **Etapa 1:** Levantamento de Requisitos e Documentação do Projeto ([`docs/`](./docs))
+- [x] **Etapa 2:** Modelagem do Banco de Dados — Diagrama Entidade-Relacionamento ([`DER`](./docs/02-diagrama-der-barbersuavibe.png))
+
+---
+
+## 📄 Documentação e Modelos
+Os documentos de especificação e o arquivo original do MySQL Workbench (`.mwb`) estão disponíveis na pasta [`/docs`](./docs).
 
 ---
 Desenvolvido por **Carregosa Tech** | Projeto Integrador Senac
